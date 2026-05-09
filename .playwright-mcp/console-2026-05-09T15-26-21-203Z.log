@@ -1,0 +1,5 @@
+[    1790ms] [ERROR] Access to XMLHttpRequest at 'https://manage.wix.com/_api/wix-html-login-webapp/user/getUserDetails' from origin 'https://base44.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://base44.com/:0
+[    1792ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://manage.wix.com/_api/wix-html-login-webapp/user/getUserDetails:0
+[    2161ms] [INFO] Running the code for the Home page. To debug this code in your browser's dev tools, open c1dmp.js. @ https://base44.com/_partials/wix-thunderbolt/dist/clientWorker.8adf6ff8.bundle.min.js:1
+[    2237ms] [LOG] v7.5 @ https://base44.com/_partials/wix-thunderbolt/dist/clientWorker.8adf6ff8.bundle.min.js:1
+[    2244ms] [LOG] v7.5 @ https://base44.com/_partials/wix-thunderbolt/dist/clientWorker.8adf6ff8.bundle.min.js:1

@@ -1,0 +1,97 @@
+[     755ms] [ERROR] Access to XMLHttpRequest at 'https://manage.wix.com/_api/wix-html-login-webapp/user/getUserDetails' from origin 'https://base44.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://base44.com/:0
+[     755ms] [WARNING] Failed to fetch username: $t: Network Error
+    at https://static.parastorage.com/services/base44-header/07bae80494a4b4298d4df5a8f63de93b16f025bf05f69dc3f0de80fe/app.bundle.min.js:6:36914
+    at Kt.handleRequestError (https://static.parastorage.com/services/base44-header/07bae80494a4b4298d4df5a8f63de93b16f025bf05f69dc3f0de80fe/app.bundle.min.js:6:36927)
+    at Kt.request (https://static.parastorage.com/services/base44-header/07bae80494a4b4298d4df5a8f63de93b16f025bf05f69dc3f0de80fe/app.bundle.min.js:6:35553) @ https://static.parastorage.com/services/base44-header/07bae80494a4b4298d4df5a8f63de93b16f025bf05f69dc3f0de80fe/app.bundle.min.js:5
+[     757ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://manage.wix.com/_api/wix-html-login-webapp/user/getUserDetails:0
+[    1485ms] [INFO] Running the code for the Home page. To debug this code in your browser's dev tools, open c1dmp.js. @ https://base44.com/_partials/wix-thunderbolt/dist/clientWorker.8adf6ff8.bundle.min.js:1
+[    1593ms] [LOG] v7.5 @ https://base44.com/_partials/wix-thunderbolt/dist/clientWorker.8adf6ff8.bundle.min.js:1
+[    1601ms] [LOG] v7.5 @ https://base44.com/_partials/wix-thunderbolt/dist/clientWorker.8adf6ff8.bundle.min.js:1
+[   14624ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[   15508ms] [WARNING] [GSI_LOGGER]: Your client application uses one of the Google One Tap prompt UI status methods that may stop functioning when FedCM becomes mandatory. Refer to the migration guide to update your code accordingly and opt-in to FedCM to test your changes. Learn more: https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#display_moment and https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#skipped_moment @ https://accounts.google.com/gsi/client:84
+[   15522ms] [ERROR] Not signed in with the identity provider. @ https://app.base44.com/login?from_url=https%3A%2F%2Fapp.base44.com%2F%3F_gl%3D1*193hum3*_gcl_au*MTczOTM4OTI5Mi4xNzc4MzQwMzU5:0
+[   18640ms] [WARNING] [Meta Pixel] - You are sending a non-standard event 'Page View'. The preferred way to send these events is using trackCustom. See 'https://developers.facebook.com/docs/ads-for-websites/pixel-events/#events' for more information. @ https://connect.facebook.net/en_US/fbevents.js:181
+[   18777ms] [ERROR] [GSI_LOGGER]: FedCM get() rejects with AbortError: signal is aborted without reason @ https://app.base44.com/static/bufferedData-B49MkZgK.js:7
+[   19693ms] [VERBOSE] [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o @ https://accounts.google.com/v3/signin/identifier?opparams=%253F&dsh=S-1357120796%3A1778340377177034&client_id=185178814199-6a35e9aqcmlm15ig0upncg07c91av8do.apps.googleusercontent.com&nonce=WIF7zm3zbXZgWvy0Ni9e&o2v=2&prompt=select_account&redirect_uri=https%3A%2F%2Fapp.base44.com%2Fapi%2Fauth%2Fcallback&response_type=code&scope=openid+email+profile&service=lso&state=%7B%22domain%22%3A+%22https%3A%2F%2Fapp.base44.com%22%2C+%22from_url%22%3A+%22https%3A%2F%2Fapp.base44.com%2F%3F_gl%3D1*193hum3*_gcl_au*MTczOTM4OTI5Mi4xNzc4MzQwMzU5%22%2C+%22marketing_client_id%22%3A+%22059c89a8-2299-43c0-85a4-b88418951e8d%22%7D&flowName=GeneralOAuthFlow&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAMGR-6x-XeavDD-Rl6_6AIjWYW9FOy5DtgS-KfKLotMls2DEXO6xPjJgyrt-qP6w3a3tZe12D-nHUJtiXQR8P7vBZU5hfbvhyea8-Nu0qbT741HVZHDB9blTsRgTCgcnHOm_fO9_M7P7ZnBzqDpaLnNpGY8q_6KcypkvwYl54bfI_tVXP-OzajzgSFGx9pidy4K9dQIWs-FjoQD0CtQehLZ1ZX9XqiQKaHAfAdL0q7Hqc4xrZaUD2hRg7ctwvZ4xQGVyQ-ko_nHGqY7UyzF3KQq5ZcqXttVkB0V52d8C2cxqvZVMYAYh0EymjEhDISP8pNhAmFDmZYPkCvHuAWqP2D1FLYEJlIWnh8F4NzC22XQL3CwKdrowNi6rbVzFCnYFJU8lYYIllsRM8wmg4_GPbDq_40Pe9rVy-Rdw3Px9tKIfavZs8YhrLQVO3FEMmNL0i4i6aCFFVs7u7Cq-s1hRxXevLIhag%26flowName%3DGeneralOAuthFlow%26as%3DS-1357120796%253A1778340377177034%26client_id%3D185178814199-6a35e9aqcmlm15ig0upncg07c91av8do.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fconsent%23&app_domain=https%3A%2F%2Fapp.base44.com&rart=ANgoxccPHjh3jUHPXZ3bNF_yeWfnmSG-45Uhw-tuRtQN9jgtfB-vKO0aK76AqAgnLwEH0V-WJu5hk2otWZoI3i4rCGCSKRkO8vssB_zzJeID_drgyqvVtGE:0
+[   19706ms] [LOG] %c%s color: red; background: yellow; font-size: 24px; WARNING! @ https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.n7L1AKtevvQ.es5.O/am=iW8AAIBQiIKQAcD4_78BAAIgiBp4PQtAE4gMAAAAAAAAAABYAAAAjQ/d=1/excm=_b,_tp,identifierview/ed=1/dg=0/wt=2/ujg=1/rs=AOaEmlEJrcdMlMIlw-fGgUrpxMXsKbAX6g/dti=1/m=_b,_tp:541
+[   19706ms] [LOG] %c%s font-size: 18px; Using this console may allow attackers to impersonate you and steal your information using an attack called Self-XSS.
+Do not enter or paste code that you do not understand. @ https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.n7L1AKtevvQ.es5.O/am=iW8AAIBQiIKQAcD4_78BAAIgiBp4PQtAE4gMAAAAAAAAAABYAAAAjQ/d=1/excm=_b,_tp,identifierview/ed=1/dg=0/wt=2/ujg=1/rs=AOaEmlEJrcdMlMIlw-fGgUrpxMXsKbAX6g/dti=1/m=_b,_tp:541
+[  364254ms] [VERBOSE] [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o @ https://accounts.google.com/v3/signin/challenge/pwd?TL=APouJz5qNuA9nLFoays8vbnyy_XPX1a0NDVPOu7Esm_GO2UI9aWfrStl1BsSDl0z&app_domain=https%3A%2F%2Fapp.base44.com&checkConnection=youtube%3A276&checkedDomains=youtube&cid=3&client_id=185178814199-6a35e9aqcmlm15ig0upncg07c91av8do.apps.googleusercontent.com&continue=https%3A%2F%2Faccounts.google.com%2Fsignin%2Foauth%2Fconsent%3Fauthuser%3Dunknown%26part%3DAJi8hAMGR-6x-XeavDD-Rl6_6AIjWYW9FOy5DtgS-KfKLotMls2DEXO6xPjJgyrt-qP6w3a3tZe12D-nHUJtiXQR8P7vBZU5hfbvhyea8-Nu0qbT741HVZHDB9blTsRgTCgcnHOm_fO9_M7P7ZnBzqDpaLnNpGY8q_6KcypkvwYl54bfI_tVXP-OzajzgSFGx9pidy4K9dQIWs-FjoQD0CtQehLZ1ZX9XqiQKaHAfAdL0q7Hqc4xrZaUD2hRg7ctwvZ4xQGVyQ-ko_nHGqY7UyzF3KQq5ZcqXttVkB0V52d8C2cxqvZVMYAYh0EymjEhDISP8pNhAmFDmZYPkCvHuAWqP2D1FLYEJlIWnh8F4NzC22XQL3CwKdrowNi6rbVzFCnYFJU8lYYIllsRM8wmg4_GPbDq_40Pe9rVy-Rdw3Px9tKIfavZs8YhrLQVO3FEMmNL0i4i6aCFFVs7u7Cq-s1hRxXevLIhag%26flowName%3DGeneralOAuthFlow%26as%3DS-1357120796%253A1778340377177034%26client_id%3D185178814199-6a35e9aqcmlm15ig0upncg07c91av8do.apps.googleusercontent.com%26requestPath%3D%252Fsignin%252Foauth%252Fconsent%23&dsh=S-1357120796%3A1778340377177034&flowName=GeneralOAuthFlow&nonce=WIF7zm3zbXZgWvy0Ni9e&o2v=2&opparams=%253F&prompt=select_account&pstMsg=1&rart=ANgoxccPHjh3jUHPXZ3bNF_yeWfnmSG-45Uhw-tuRtQN9jgtfB-vKO0aK76AqAgnLwEH0V-WJu5hk2otWZoI3i4rCGCSKRkO8vssB_zzJeID_drgyqvVtGE&redirect_uri=https%3A%2F%2Fapp.base44.com%2Fapi%2Fauth%2Fcallback&response_type=code&scope=openid%20email%20profile&service=lso&state=%7B%22domain%22%3A%20%22https%3A%2F%2Fapp.base44.com%22%2C%20%22from_url%22%3A%20%22https%3A%2F%2Fapp.base44.com%2F%3F_gl%3D1*193hum3*_gcl_au*MTczOTM4OTI5Mi4xNzc4MzQwMzU5%22%2C%20%22marketing_client_id%22%3A%20%22059c89a8-2299-43c0-85a4-b88418951e8d%22%7D:0
+[  416598ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://app.base44.com/api/auth/callback?state=%7B%22domain%22%3A+%22https%3A%2F%2Fapp.base44.com%22%2C+%22from_url%22%3A+%22https%3A%2F%2Fapp.base44.com%2F%3F_gl%3D1*193hum3*_gcl_au*MTczOTM4OTI5Mi4xNzc4MzQwMzU5%22%2C+%22marketing_client_id%22%3A+%22059c89a8-2299-43c0-85a4-b88418951e8d%22%7D&iss=https%3A%2F%2Faccounts.google.com&code=4%2F0AeoWuM9BcNszkzqjuvWQHwDemnZjbll5Q18IqmPl9ePffiF3daY_8mfQydvJzf6Udzdjvw&scope=email+profile+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.profile+openid+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fuserinfo.email&authuser=0&prompt=none:0
+[  425708ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[  426202ms] [WARNING] [GSI_LOGGER]: Your client application uses one of the Google One Tap prompt UI status methods that may stop functioning when FedCM becomes mandatory. Refer to the migration guide to update your code accordingly and opt-in to FedCM to test your changes. Learn more: https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#display_moment and https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#skipped_moment @ https://accounts.google.com/gsi/client:84
+[  429426ms] [WARNING] [Meta Pixel] - You are sending a non-standard event 'Page View'. The preferred way to send these events is using trackCustom. See 'https://developers.facebook.com/docs/ads-for-websites/pixel-events/#events' for more information. @ https://connect.facebook.net/en_US/fbevents.js:181
+[  429482ms] [ERROR] The request has been aborted. @ https://app.base44.com/login?from_url=https%3A%2F%2Fapp.base44.com%2F%3F_gl%3D1*193hum3*_gcl_au*MTczOTM4OTI5Mi4xNzc4MzQwMzU5:0
+[  429482ms] [ERROR] [GSI_LOGGER]: FedCM get() rejects with AbortError: signal is aborted without reason @ https://app.base44.com/static/bufferedData-B49MkZgK.js:7
+[  430278ms] [LOG] %c%s color: red; background: yellow; font-size: 24px; WARNING! @ https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en.DyC8OwPtVAE.es5.O/am=iW8AAIBQiIKQAcD4_78BAAIgiBp4PQtAE4gMAAAAAAAAAABYAAAAjQ/d=1/excm=_b,_tp,accountchooserview/ed=1/dg=0/wt=2/ujg=1/rs=AOaEmlFo70MF-9Zn38K2jwcLWcJ_sEgR-g/dti=1/m=_b,_tp:541
+[  430278ms] [LOG] %c%s font-size: 18px; Using this console may allow attackers to impersonate you and steal your information using an attack called Self-XSS.
+Do not enter or paste code that you do not understand. @ https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en.DyC8OwPtVAE.es5.O/am=iW8AAIBQiIKQAcD4_78BAAIgiBp4PQtAE4gMAAAAAAAAAABYAAAAjQ/d=1/excm=_b,_tp,accountchooserview/ed=1/dg=0/wt=2/ujg=1/rs=AOaEmlFo70MF-9Zn38K2jwcLWcJ_sEgR-g/dti=1/m=_b,_tp:541
+[  433548ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[  437093ms] [WARNING] [Meta Pixel] - You are sending a non-standard event 'Page View'. The preferred way to send these events is using trackCustom. See 'https://developers.facebook.com/docs/ads-for-websites/pixel-events/#events' for more information. @ https://connect.facebook.net/en_US/fbevents.js:181
+[  440252ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[  440472ms] [WARNING] Datadog Browser SDK: No storage available for session. We will not send any data. @ https://app.base44.com/builder-bridge.js?t=1778340798:12740
+[  440474ms] [WARNING] Datadog Browser SDK: No storage available for session. We will not send any data. @ https://app.base44.com/builder-bridge.js?t=1778340798:12740
+[  442621ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ https://app.base44.com/builder-bridge.js?t=1778340798:12740
+[  442631ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ https://app.base44.com/builder-bridge.js?t=1778340798:12740
+[  784898ms] [WARNING]  @ https://cdn.tailwindcss.com/:0
+[  784898ms] [WARNING] warn - As of Tailwind CSS v2.2, `lightBlue` has been renamed to `sky`. @ https://cdn.tailwindcss.com/:0
+[  784899ms] [WARNING] warn - Update your configuration file to silence this warning. @ https://cdn.tailwindcss.com/:0
+[  784899ms] [WARNING]  @ https://cdn.tailwindcss.com/:0
+[  784899ms] [WARNING] warn - As of Tailwind CSS v3.0, `warmGray` has been renamed to `stone`. @ https://cdn.tailwindcss.com/:0
+[  784899ms] [WARNING] warn - Update your configuration file to silence this warning. @ https://cdn.tailwindcss.com/:0
+[  784899ms] [WARNING]  @ https://cdn.tailwindcss.com/:0
+[  784899ms] [WARNING] warn - As of Tailwind CSS v3.0, `trueGray` has been renamed to `neutral`. @ https://cdn.tailwindcss.com/:0
+[  784899ms] [WARNING] warn - Update your configuration file to silence this warning. @ https://cdn.tailwindcss.com/:0
+[  784900ms] [WARNING]  @ https://cdn.tailwindcss.com/:0
+[  784900ms] [WARNING] warn - As of Tailwind CSS v3.0, `coolGray` has been renamed to `gray`. @ https://cdn.tailwindcss.com/:0
+[  784900ms] [WARNING] warn - Update your configuration file to silence this warning. @ https://cdn.tailwindcss.com/:0
+[  784900ms] [WARNING]  @ https://cdn.tailwindcss.com/:0
+[  784900ms] [WARNING] warn - As of Tailwind CSS v3.0, `blueGray` has been renamed to `slate`. @ https://cdn.tailwindcss.com/:0
+[  784900ms] [WARNING] warn - Update your configuration file to silence this warning. @ https://cdn.tailwindcss.com/:0
+[  891977ms] Uncaught (in promise) Canceled: Canceled
+    at cancel (https://cdn.jsdelivr.net/npm/monaco-editor@0.55.1/min/vs/editor.api-CalNCsUg.js:6:10340)
+    at restore (https://cdn.jsdelivr.net/npm/monaco-editor@0.55.1/min/vs/editor.api-CalNCsUg.js:458:19032)
+    at restoreViewState (https://cdn.jsdelivr.net/npm/monaco-editor@0.55.1/min/vs/editor.api-CalNCsUg.js:458:26816)
+    at restoreViewState (https://cdn.jsdelivr.net/npm/monaco-editor@0.55.1/min/vs/editor.api-CalNCsUg.js:221:29749)
+    at restoreViewState (https://cdn.jsdelivr.net/npm/monaco-editor@0.55.1/min/vs/editor.api-CalNCsUg.js:256:7860)
+    at <anonymous> (https://app.base44.com/static/GenericContentSkeleton-CKEOl19j.js:329:41943)
+    at B2 (https://app.base44.com/static/vendor-ui-BugM9BuO.js:39:24339)
+    at Ui (https://app.base44.com/static/vendor-ui-BugM9BuO.js:39:42682)
+    at <anonymous> (https://app.base44.com/static/vendor-ui-BugM9BuO.js:39:40935)
+    at E (https://app.base44.com/static/vendor-ui-BugM9BuO.js:24:1593)
+    at he (https://app.base44.com/static/vendor-ui-BugM9BuO.js:24:1963)
+[  896363ms] Uncaught (in promise) TypeError: Cannot read properties of null (reading 'sequence')
+    at <anonymous> (https://scripts.clarity.ms/0.8.62/clarity.js:1:48711)
+    at <anonymous> (https://scripts.clarity.ms/0.8.62/clarity.js:1:6498)
+    at <anonymous> (https://scripts.clarity.ms/0.8.62/clarity.js:1:6603)
+    at o (https://scripts.clarity.ms/0.8.62/clarity.js:1:5320)
+[  896776ms] Uncaught (in promise) TypeError: Cannot read properties of null (reading 'sequence')
+    at <anonymous> (https://scripts.clarity.ms/0.8.62/clarity.js:1:48711)
+    at <anonymous> (https://scripts.clarity.ms/0.8.62/clarity.js:1:6498)
+    at <anonymous> (https://scripts.clarity.ms/0.8.62/clarity.js:1:6603)
+    at o (https://scripts.clarity.ms/0.8.62/clarity.js:1:5320)
+[  916754ms] Uncaught (in promise) TypeError: Cannot read properties of null (reading 'sequence')
+    at <anonymous> (https://scripts.clarity.ms/0.8.62/clarity.js:1:48711)
+    at <anonymous> (https://scripts.clarity.ms/0.8.62/clarity.js:1:6498)
+    at <anonymous> (https://scripts.clarity.ms/0.8.62/clarity.js:1:6603)
+    at o (https://scripts.clarity.ms/0.8.62/clarity.js:1:5320)
+[  917655ms] Uncaught (in promise) TypeError: Cannot read properties of null (reading 'sequence')
+    at <anonymous> (https://scripts.clarity.ms/0.8.62/clarity.js:1:48711)
+    at <anonymous> (https://scripts.clarity.ms/0.8.62/clarity.js:1:6498)
+    at <anonymous> (https://scripts.clarity.ms/0.8.62/clarity.js:1:6603)
+    at o (https://scripts.clarity.ms/0.8.62/clarity.js:1:5320)
+[  918937ms] Uncaught (in promise) TypeError: Cannot read properties of null (reading 'sequence')
+    at <anonymous> (https://scripts.clarity.ms/0.8.62/clarity.js:1:48711)
+    at <anonymous> (https://scripts.clarity.ms/0.8.62/clarity.js:1:6498)
+    at <anonymous> (https://scripts.clarity.ms/0.8.62/clarity.js:1:6603)
+    at o (https://scripts.clarity.ms/0.8.62/clarity.js:1:5320)
+[  926243ms] Uncaught (in promise) TypeError: Cannot read properties of null (reading 'sequence')
+    at <anonymous> (https://scripts.clarity.ms/0.8.62/clarity.js:1:48711)
+    at <anonymous> (https://scripts.clarity.ms/0.8.62/clarity.js:1:6498)
+    at <anonymous> (https://scripts.clarity.ms/0.8.62/clarity.js:1:6603)
+    at o (https://scripts.clarity.ms/0.8.62/clarity.js:1:5320)
+[  927016ms] Uncaught (in promise) TypeError: Cannot read properties of null (reading 'sequence')
+    at <anonymous> (https://scripts.clarity.ms/0.8.62/clarity.js:1:48711)
+    at <anonymous> (https://scripts.clarity.ms/0.8.62/clarity.js:1:6498)
+    at <anonymous> (https://scripts.clarity.ms/0.8.62/clarity.js:1:6603)
+    at o (https://scripts.clarity.ms/0.8.62/clarity.js:1:5320)

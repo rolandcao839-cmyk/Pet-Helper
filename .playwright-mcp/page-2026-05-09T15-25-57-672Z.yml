@@ -1,0 +1,408 @@
+- generic [active] [ref=e1]:
+  - banner:
+    - generic [ref=e2]:
+      - link "base44 logo, homepage" [ref=e3] [cursor=pointer]:
+        - /url: https://base44.com/
+        - img [ref=e4]
+      - generic [ref=e7]:
+        - link "Start Building" [ref=e8] [cursor=pointer]:
+          - /url: https://app.base44.com/
+        - button "Open navigation menu" [ref=e9]:
+          - img [ref=e11]
+  - generic [ref=e14]:
+    - region "top of page"
+    - generic [ref=e22]:
+      - generic:
+        - main:
+          - generic [ref=e27]:
+            - navigation [ref=e31]:
+              - paragraph [ref=e40]: Apps
+              - generic [ref=e41]:
+                - generic [ref=e43]:
+                  - paragraph [ref=e46]: Superagents
+                  - img [ref=e49]
+                - button "Super agents page - New" [ref=e55] [cursor=pointer]:
+                  - generic: Super agents page - New
+            - generic [ref=e56]:
+              - heading "Turn your ideas into apps" [level=1] [ref=e59]
+              - paragraph [ref=e61]: Base44 lets you build fully-functional apps in minutes with just your words. No coding necessary.
+            - generic [ref=e62]:
+              - generic [ref=e76]:
+                - textbox [ref=e79]:
+                  - /placeholder: Build me a travel itinerary app for weekend getaways
+                - generic [ref=e80]:
+                  - generic [ref=e82]:
+                    - button "open dropdown" [disabled]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img
+                  - generic [ref=e83]:
+                    - generic [ref=e85]:
+                      - generic [ref=e86]: Plan
+                      - switch "Plan" [ref=e88]
+                    - generic [ref=e91]:
+                      - paragraph [ref=e94]: Plan
+                      - button "Enable Plan mode to have the AI create a detailed plan before building your app." [ref=e96] [cursor=pointer]:
+                        - img [ref=e100]
+                - generic [ref=e103]:
+                  - generic [ref=e107]:
+                    - button "To use voice input, enable Speech Recognition in your iPhone settings" [disabled]:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img
+                  - button "Start the build" [ref=e109] [cursor=pointer]:
+                    - img [ref=e113]
+              - generic [ref=e116]:
+                - paragraph [ref=e119]: "Not sure where to start? Try one of these:"
+                - generic [ref=e123]:
+                  - list:
+                    - listitem [ref=e124]:
+                      - button "Reporting Dashboard" [ref=e126] [cursor=pointer]:
+                        - generic [ref=e127]: Reporting Dashboard
+                    - listitem [ref=e128]:
+                      - button "Gaming Platform" [ref=e130] [cursor=pointer]:
+                        - generic [ref=e131]: Gaming Platform
+                    - listitem [ref=e132]:
+                      - button "Onboarding Portal" [ref=e134] [cursor=pointer]:
+                        - generic [ref=e135]: Onboarding Portal
+                    - listitem [ref=e136]:
+                      - button "Room Visualizer" [ref=e138] [cursor=pointer]:
+                        - generic [ref=e139]: Room Visualizer
+                    - listitem [ref=e140]:
+                      - button "Networking App" [ref=e142] [cursor=pointer]:
+                        - generic [ref=e143]: Networking App
+          - heading "Consider yourself limitless" [level=2] [ref=e158]
+          - generic [ref=e161]:
+            - generic [ref=e179]:
+              - generic:
+                - img "Task management app built on Base44, showing grouped task boards for Product, Marketing, and Design." [ref=e184]
+                - generic [ref=e185]:
+                  - generic [ref=e187]:
+                    - generic [ref=e189]:
+                      - paragraph [ref=e192]: "01"
+                      - paragraph [ref=e194]: /
+                      - paragraph [ref=e196]: "04"
+                    - heading "Create at the speed of thought" [level=3] [ref=e198]
+                  - paragraph [ref=e200]: Tell Base44 your idea, and watch it transform into a working app with all the building blocks already in place, from beautifully designed pages to user flows and one-click integrations.
+                  - link "Start building" [ref=e204] [cursor=pointer]:
+                    - /url: https://app.base44.com/register
+                    - generic [ref=e206]: Start building
+            - generic [ref=e213]:
+              - generic:
+                - img "Base44 builder interface displaying the creation of an e-commerce app, including user authentication and product catalog." [ref=e218]
+                - generic [ref=e219]:
+                  - generic [ref=e221]:
+                    - generic [ref=e223]:
+                      - paragraph [ref=e226]: "02"
+                      - paragraph [ref=e228]: /
+                      - paragraph [ref=e230]: "04"
+                    - heading "A backend that builds with you" [level=3] [ref=e232]
+                  - paragraph [ref=e234]: While you shape the idea, Base44 automatically sets up the logic and infrastructure so your app works out of the box. User logins, authentication, data storage, and role-based permissions are generated behind the scenes.
+                  - link "Start building" [ref=e238] [cursor=pointer]:
+                    - /url: https://app.base44.com/register
+                    - generic [ref=e240]: Start building
+            - generic [ref=e247]:
+              - generic:
+                - img "Learning app dashboard built on Base44, displayed in a browser with a custom domain URL." [ref=e252]
+                - generic [ref=e253]:
+                  - generic [ref=e255]:
+                    - generic [ref=e257]:
+                      - paragraph [ref=e260]: "03"
+                      - paragraph [ref=e262]: /
+                      - paragraph [ref=e264]: "04"
+                    - heading "Ready to use, instantly" [level=3] [ref=e266]
+                  - paragraph [ref=e268]: Our platform comes with built-in hosting, analytics, and custom domains so when your app is ready to go live, all you have to do is press publish.
+                  - link "Start building" [ref=e272] [cursor=pointer]:
+                    - /url: https://app.base44.com/register
+                    - generic [ref=e274]: Start building
+            - generic [ref=e281]:
+              - generic:
+                - img "Base44 Settings interface displaying automatic and manual AI mode selection options." [ref=e286]
+                - generic [ref=e287]:
+                  - generic [ref=e289]:
+                    - generic [ref=e291]:
+                      - paragraph [ref=e294]: "04"
+                      - paragraph [ref=e296]: /
+                      - paragraph [ref=e298]: "04"
+                    - heading "One platform. Any agent." [level=3] [ref=e300]
+                  - paragraph [ref=e302]: Get access to the latest AI models as they launch. Base44 automatically selects the best model for your project, or you can choose the one that fits your build, your style, and your workflow.
+                  - link "Start building" [ref=e306] [cursor=pointer]:
+                    - /url: https://app.base44.com/register
+                    - generic [ref=e308]: Start building
+          - generic [ref=e315]:
+            - generic [ref=e319]:
+              - generic:
+                - paragraph [ref=e326]: Application
+                - paragraph [ref=e333]: Prompt
+            - generic [ref=e336]:
+              - img "Streaming app built on base44, showing a “Continue watching” section with movie and TV show cards." [ref=e342]
+              - img "Learning app, built on Base44, showing a courses dashboard with recently watched lessons, navigation tabs, and saved content." [ref=e347]
+              - img "Financial dashboard app built on Base44, displaying revenue forecasts, monthly averages and expense breakdowns." [ref=e352]
+              - img "Personal health and meal planning app, built on Base44, showing calorie tracking, water intake, groceries, and recipes." [ref=e357]
+              - img "Outdoor adventure app built on Base44, showing a mountain trail page with scenic imagery, route details, and activity stats." [ref=e362]
+          - generic [ref=e363]:
+            - generic [ref=e367]:
+              - generic [ref=e369]:
+                - heading "Pricing plans for every need" [level=2] [ref=e372]
+                - paragraph [ref=e374]: Scale as you go with plans designed to match your growth.
+              - generic [ref=e377]:
+                - generic [ref=e379]:
+                  - heading "Start for free" [level=3] [ref=e382]
+                  - generic [ref=e383]:
+                    - paragraph [ref=e386]: "Get access to:"
+                    - generic [ref=e387]:
+                      - list:
+                        - listitem [ref=e388]:
+                          - img [ref=e392]
+                          - paragraph [ref=e396]: All core features
+                        - listitem [ref=e397]:
+                          - img [ref=e401]
+                          - paragraph [ref=e405]: Built-in integrations
+                        - listitem [ref=e406]:
+                          - img [ref=e410]
+                          - paragraph [ref=e414]: Authentication system
+                        - listitem [ref=e415]:
+                          - img [ref=e419]
+                          - paragraph [ref=e423]: Database functionality
+                  - link "Start building" [ref=e427] [cursor=pointer]:
+                    - /url: https://app.base44.com/register
+                    - generic [ref=e429]: Start building
+                - generic [ref=e430]:
+                  - heading "Paid plans from" [level=3] [ref=e433]
+                  - generic [ref=e434]:
+                    - generic [ref=e436]:
+                      - paragraph [ref=e439]: $20
+                      - paragraph [ref=e441]: /mo
+                    - paragraph [ref=e443]: Upgrade as you go for more credits, more features, and more support.
+                  - link "See all plans" [ref=e447] [cursor=pointer]:
+                    - /url: https://base44.com/pricing
+                    - generic [ref=e449]: See all plans
+            - generic [ref=e452]:
+              - paragraph [ref=e455]: Looking for enterprise solutions?
+              - generic [ref=e456] [cursor=pointer]:
+                - generic [ref=e459]: Contact sales
+                - img [ref=e462]
+                - link "Contact sales" [ref=e466]:
+                  - /url: https://base44.com/enterprise
+          - generic [ref=e472]:
+            - heading "Frequently asked questions" [level=2] [ref=e475]
+            - generic [ref=e480]:
+              - list:
+                - listitem [ref=e481]:
+                  - generic [ref=e483]:
+                    - heading "What is Base44?" [level=3] [ref=e486]
+                    - img [ref=e489]
+                    - button "Show more" [expanded] [ref=e493] [cursor=pointer]
+                - listitem [ref=e496]:
+                  - generic [ref=e498]:
+                    - heading "How does Base44 work?" [level=3] [ref=e501]
+                    - img [ref=e504]
+                    - button "Show more" [ref=e508] [cursor=pointer]
+                - listitem [ref=e511]:
+                  - generic [ref=e513]:
+                    - heading "How much does it cost to use Base44?" [level=3] [ref=e516]
+                    - img [ref=e519]
+                    - button "Show more" [ref=e523] [cursor=pointer]
+                - listitem [ref=e526]:
+                  - generic [ref=e528]:
+                    - heading "Do I need coding experience to use Base44?" [level=3] [ref=e531]
+                    - img [ref=e534]
+                    - button "Show more" [ref=e538] [cursor=pointer]
+                - listitem [ref=e541]:
+                  - generic [ref=e543]:
+                    - heading "How do I build an AI app with Base44?" [level=3] [ref=e546]
+                    - img [ref=e549]
+                    - button "Show more" [ref=e553] [cursor=pointer]
+                - listitem [ref=e556]:
+                  - generic [ref=e558]:
+                    - heading "Can I create a website for free?" [level=3] [ref=e561]
+                    - img [ref=e564]
+                    - button "Show more" [ref=e568] [cursor=pointer]
+                - listitem [ref=e571]:
+                  - generic [ref=e573]:
+                    - heading "What types of applications can I build with Base44?" [level=3] [ref=e576]
+                    - img [ref=e579]
+                    - button "Show more" [ref=e583] [cursor=pointer]
+                - listitem [ref=e586]:
+                  - generic [ref=e588]:
+                    - heading "What kind of integrations does Base44 support?" [level=3] [ref=e591]
+                    - img [ref=e594]
+                    - button "Show more" [ref=e598] [cursor=pointer]
+                - listitem [ref=e601]:
+                  - generic [ref=e603]:
+                    - heading "How do credits work on Base44?" [level=3] [ref=e606]
+                    - img [ref=e609]
+                    - button "Show more" [ref=e613] [cursor=pointer]
+                - listitem [ref=e616]:
+                  - generic [ref=e618]:
+                    - heading "How are Base44 AI applications deployed?" [level=3] [ref=e621]
+                    - img [ref=e624]
+                    - button "Show more" [ref=e628] [cursor=pointer]
+                - listitem [ref=e631]:
+                  - generic [ref=e633]:
+                    - heading "What is a Superagent and how does it relate to my Base44 app?" [level=3] [ref=e636]
+                    - img [ref=e639]
+                    - button "Show more" [ref=e643] [cursor=pointer]
+                - listitem [ref=e646]:
+                  - generic [ref=e648]:
+                    - heading "Is my data secure with Base44?" [level=3] [ref=e651]
+                    - img [ref=e654]
+                    - button "Show more" [ref=e658] [cursor=pointer]
+                - listitem [ref=e661]:
+                  - generic [ref=e663]:
+                    - heading "Do I own the applications I create with Base44?" [level=3] [ref=e666]
+                    - img [ref=e669]
+                    - button "Show more" [ref=e673] [cursor=pointer]
+          - generic [ref=e693]:
+            - heading "So, what are we building?" [level=2] [ref=e698]
+            - link "Get started" [ref=e702] [cursor=pointer]:
+              - /url: https://app.base44.com/register
+              - generic [ref=e703]:
+                - generic [ref=e704]: Get started
+                - img [ref=e707]
+        - contentinfo:
+          - generic [ref=e717]:
+            - generic [ref=e719]:
+              - generic [ref=e721]:
+                - link "Base44 logo." [ref=e724] [cursor=pointer]:
+                  - /url: https://base44.com
+                  - img "Base44 logo." [ref=e726]
+                - paragraph [ref=e736]: Base44 is the AI-powered platform that lets users build fully functioning apps in minutes. Using nothing but natural language, Base44 enables anyone to turn their words into productivity apps, back-office tools, customer portals, or complete enterprise products that are ready to use—no integrations required.
+                - generic [ref=e737]:
+                  - link "Twitter." [ref=e740] [cursor=pointer]:
+                    - /url: https://x.com/base44
+                    - img "Twitter." [ref=e742]
+                  - link "Discord." [ref=e746] [cursor=pointer]:
+                    - /url: https://discord.com/invite/ThpYPZpVts
+                    - img "Discord." [ref=e748]
+                  - link "Linkedin." [ref=e752] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/base44/
+                    - img "Linkedin." [ref=e754]
+                  - link "Reddit." [ref=e758] [cursor=pointer]:
+                    - /url: https://www.reddit.com/r/Base44/
+                    - img "Reddit." [ref=e760]
+              - generic [ref=e764]:
+                - paragraph [ref=e767]: COMPANY
+                - generic [ref=e768]:
+                  - list:
+                    - listitem [ref=e769]:
+                      - link "About Us" [ref=e772] [cursor=pointer]:
+                        - /url: https://base44.com/about-us
+                        - generic [ref=e774]: About Us
+                    - listitem [ref=e775]:
+                      - link "Affiliate Program" [ref=e778] [cursor=pointer]:
+                        - /url: https://base44.com/affiliates
+                        - generic [ref=e780]: Affiliate Program
+                    - listitem [ref=e781]:
+                      - link "Careers" [ref=e784] [cursor=pointer]:
+                        - /url: https://careers.base44.com/
+                        - generic [ref=e786]: Careers
+                - paragraph [ref=e788]: PRODUCT
+                - generic [ref=e789]:
+                  - list:
+                    - listitem [ref=e790]:
+                      - link "Features" [ref=e793] [cursor=pointer]:
+                        - /url: https://base44.com/features
+                        - generic [ref=e795]: Features
+                    - listitem [ref=e796]:
+                      - link "Integrations" [ref=e799] [cursor=pointer]:
+                        - /url: https://base44.com/integrations
+                        - generic [ref=e801]: Integrations
+                    - listitem [ref=e802]:
+                      - link "Enterprise" [ref=e805] [cursor=pointer]:
+                        - /url: https://base44.com/enterprise
+                        - generic [ref=e807]: Enterprise
+                    - listitem [ref=e808]:
+                      - link "Pricing" [ref=e811] [cursor=pointer]:
+                        - /url: https://base44.com/pricing
+                        - generic [ref=e813]: Pricing
+                    - listitem [ref=e814]:
+                      - link "Roadmap" [ref=e817] [cursor=pointer]:
+                        - /url: https://feedback.base44.com/roadmap
+                        - generic [ref=e819]: Roadmap
+                    - listitem [ref=e820]:
+                      - link "Changelog" [ref=e823] [cursor=pointer]:
+                        - /url: https://base44.com/changelog
+                        - generic [ref=e825]: Changelog
+                    - listitem [ref=e826]:
+                      - link "Feature Request" [ref=e829] [cursor=pointer]:
+                        - /url: https://feedback.base44.com/
+                        - generic [ref=e831]: Feature Request
+                    - listitem [ref=e832]:
+                      - link "Use Cases" [ref=e835] [cursor=pointer]:
+                        - /url: https://base44.com/use-cases
+                        - generic [ref=e837]: Use Cases
+                    - listitem [ref=e838]:
+                      - link "Status" [ref=e841] [cursor=pointer]:
+                        - /url: https://status.base44.com/
+                        - generic [ref=e843]: Status
+                    - listitem [ref=e844]:
+                      - link "Backend Platform" [ref=e847] [cursor=pointer]:
+                        - /url: https://base44.com/backend
+                        - generic [ref=e849]: Backend Platform
+                    - listitem [ref=e850]:
+                      - link "Superagents" [ref=e853] [cursor=pointer]:
+                        - /url: https://base44.com/superagents
+                        - generic [ref=e855]: Superagents
+                    - listitem [ref=e856]:
+                      - link "AI App Builder" [ref=e859] [cursor=pointer]:
+                        - /url: https://base44.com/ai-app-builder
+                        - generic [ref=e861]: AI App Builder
+                    - listitem [ref=e862]:
+                      - link "AI Website Builder" [ref=e865] [cursor=pointer]:
+                        - /url: https://base44.com/ai-website-builder
+                        - generic [ref=e867]: AI Website Builder
+                - paragraph [ref=e869]: RESOURCES
+                - generic [ref=e870]:
+                  - list:
+                    - listitem [ref=e871]:
+                      - link "Docs & FAQs" [ref=e874] [cursor=pointer]:
+                        - /url: https://docs.base44.com/
+                        - generic [ref=e876]: Docs & FAQs
+                    - listitem [ref=e877]:
+                      - link "Higher Ed" [ref=e880] [cursor=pointer]:
+                        - /url: https://base44.com/highered
+                        - generic [ref=e882]: Higher Ed
+                    - listitem [ref=e883]:
+                      - link "Community" [ref=e886] [cursor=pointer]:
+                        - /url: https://discord.com/invite/ThpYPZpVts
+                        - generic [ref=e888]: Community
+                    - listitem [ref=e889]:
+                      - link "Blog" [ref=e892] [cursor=pointer]:
+                        - /url: https://base44.com/blog
+                        - generic [ref=e894]: Blog
+                    - listitem [ref=e895]:
+                      - link "Hire a Partner" [ref=e898] [cursor=pointer]:
+                        - /url: https://base44.com/hire-a-partner
+                        - generic [ref=e900]: Hire a Partner
+                - paragraph [ref=e902]: LEGAL
+                - generic [ref=e903]:
+                  - list:
+                    - listitem [ref=e904]:
+                      - link "Privacy Policy" [ref=e907] [cursor=pointer]:
+                        - /url: https://base44.com/privacy-policy
+                        - generic [ref=e909]: Privacy Policy
+                    - listitem [ref=e910]:
+                      - link "Terms of Service" [ref=e913] [cursor=pointer]:
+                        - /url: https://base44.com/terms-of-service
+                        - generic [ref=e915]: Terms of Service
+                    - listitem [ref=e916]:
+                      - link "Security" [ref=e919] [cursor=pointer]:
+                        - /url: https://base44.com/security
+                        - generic [ref=e921]: Security
+                    - listitem [ref=e922]:
+                      - link "Report Misuse" [ref=e925] [cursor=pointer]:
+                        - /url: https://base44.com/misuse
+                        - generic [ref=e927]: Report Misuse
+                    - listitem [ref=e928]:
+                      - link "Responsible Use Policy" [ref=e931] [cursor=pointer]:
+                        - /url: https://base44.com/responsible-use
+                        - generic [ref=e933]: Responsible Use Policy
+                    - listitem [ref=e934]:
+                      - link "Accessibility Statement" [ref=e937] [cursor=pointer]:
+                        - /url: https://base44.com/accessibility-statement
+                        - generic [ref=e939]: Accessibility Statement
+            - paragraph [ref=e944]: © 2026 Base44 Inc. All rights reserved.
+    - region "bottom of page"
