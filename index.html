@@ -5,6 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Pet Helper — Find Your Lost Pet</title>
   <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://rgfhpoimgizwqojbaduf.supabase.co" crossorigin>
+  <style>
+    .nav-auth { color: white; font-size: 0.9rem; display: flex; align-items: center; gap: 12px; }
+    .nav-auth span { opacity: 0.85; }
+    .signout-btn {
+      background: rgba(255,255,255,0.2);
+      border: 1px solid rgba(255,255,255,0.5);
+      color: white;
+      padding: 5px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.85rem;
+    }
+    .signout-btn:hover { background: rgba(255,255,255,0.3); }
+  </style>
 </head>
 <body>
 
@@ -15,6 +31,9 @@
       <li><a href="board.html">Lost Pets</a></li>
       <li><a href="report.html">Report a Lost Pet</a></li>
     </ul>
+    <div class="nav-auth" id="nav-auth">
+      <a href="auth.html" style="color:white">Sign In</a>
+    </div>
   </nav>
 
   <section class="hero">
@@ -51,6 +70,26 @@
   <footer>
     <p>Pet Helper — A Grade 6 Class Project &copy; 2026</p>
   </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase.js"></script>
+  <script>
+    db.auth.onAuthStateChange((event, session) => {
+      const el = document.getElementById('nav-auth')
+      if (session) {
+        el.innerHTML = `
+          <span>${session.user.email}</span>
+          <button class="signout-btn" onclick="signOut()">Sign Out</button>
+        `
+      } else {
+        el.innerHTML = `<a href="auth.html" style="color:white">Sign In</a>`
+      }
+    })
+
+    async function signOut() {
+      await db.auth.signOut()
+    }
+  </script>
 
 </body>
 </html>

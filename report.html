@@ -5,6 +5,39 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Report a Lost Pet — Pet Helper</title>
   <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://rgfhpoimgizwqojbaduf.supabase.co" crossorigin>
+  <style>
+    .image-preview {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-top: 10px;
+      display: none;
+    }
+    .upload-area {
+      border: 2px dashed #ddd;
+      border-radius: 8px;
+      padding: 24px;
+      text-align: center;
+      color: #999;
+      cursor: pointer;
+      transition: border-color 0.2s;
+    }
+    .upload-area:hover { border-color: #ff7043; }
+    .upload-area input { display: none; }
+    .status-msg {
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin-bottom: 16px;
+      font-size: 0.9rem;
+      display: none;
+    }
+    .status-msg.error { background: #fdecea; color: #c62828; }
+    .status-msg.success { background: #e8f5e9; color: #2e7d32; }
+    .btn:disabled { opacity: 0.6; cursor: not-allowed; }
+  </style>
 </head>
 <body>
 
@@ -22,7 +55,9 @@
     <p>Fill in the details below. The more information you provide, the easier it is for others to help.</p>
 
     <div class="form-card">
-      <form>
+      <div id="status-msg" class="status-msg"></div>
+
+      <form id="report-form" onsubmit="handleSubmit(event)">
         <div class="form-group">
           <label for="pet-name">Pet's Name</label>
           <input type="text" id="pet-name" placeholder="e.g. Murphy" required />
@@ -65,7 +100,16 @@
           <input type="text" id="contact" placeholder="Phone number or email address" required />
         </div>
 
-        <button type="submit" class="btn">Submit Report</button>
+        <div class="form-group">
+          <label>Photo of Your Pet</label>
+          <div class="upload-area" onclick="document.getElementById('pet-image').click()">
+            <input type="file" id="pet-image" accept="image/*" onchange="previewImage(event)" />
+            <p style="margin:0">Click to upload a photo &mdash; JPG, PNG, or GIF</p>
+          </div>
+          <img id="image-preview" class="image-preview" alt="Preview" />
+        </div>
+
+        <button type="submit" class="btn" id="submit-btn" style="width:100%">Submit Report</button>
       </form>
     </div>
   </div>
@@ -73,6 +117,71 @@
   <footer>
     <p>Pet Helper — A Grade 6 Class Project &copy; 2026</p>
   </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase.js"></script>
+  <script>
+    db.auth.getSession().then(({ data: { session } }) => {
+      if (!session) window.location.href = 'auth.html'
+    })
+
+    function previewImage(e) {
+      const file = e.target.files[0]
+      if (!file) return
+      const preview = document.getElementById('image-preview')
+      preview.src = URL.createObjectURL(file)
+      preview.style.display = 'block'
+    }
+
+    function showMsg(text, type) {
+      const el = document.getElementById('status-msg')
+      el.textContent = text
+      el.className = 'status-msg ' + type
+      el.style.display = 'block'
+    }
+
+    async function handleSubmit(e) {
+      e.preventDefault()
+      const btn = document.getElementById('submit-btn')
+      btn.disabled = true
+      btn.textContent = 'Submitting...'
+
+      let imageUrl = null
+      const imageFile = document.getElementById('pet-image').files[0]
+
+      if (imageFile) {
+        const fileName = `${Date.now()}-${imageFile.name.replace(/\s/g, '_')}`
+        const { error: uploadError } = await db.storage.from('pet-images').upload(fileName, imageFile)
+        if (uploadError) {
+          showMsg('Image upload failed: ' + uploadError.message, 'error')
+          btn.disabled = false
+          btn.textContent = 'Submit Report'
+          return
+        }
+        const { data: { publicUrl } } = db.storage.from('pet-images').getPublicUrl(fileName)
+        imageUrl = publicUrl
+      }
+
+      const { error } = await db.from('reports').insert({
+        pet_name: document.getElementById('pet-name').value,
+        pet_type: document.getElementById('pet-type').value,
+        breed: document.getElementById('breed').value,
+        location: document.getElementById('location').value,
+        date_last_seen: document.getElementById('date').value,
+        description: document.getElementById('description').value,
+        contact: document.getElementById('contact').value,
+        image_url: imageUrl
+      })
+
+      if (error) {
+        showMsg('Something went wrong: ' + error.message, 'error')
+        btn.disabled = false
+        btn.textContent = 'Submit Report'
+      } else {
+        window.location.href = 'board.html'
+      }
+    }
+  </script>
 
 </body>
 </html>

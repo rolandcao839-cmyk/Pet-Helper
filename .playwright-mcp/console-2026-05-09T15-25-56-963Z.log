@@ -95,3 +95,8 @@ Do not enter or paste code that you do not understand. @ https://www.gstatic.com
     at <anonymous> (https://scripts.clarity.ms/0.8.62/clarity.js:1:6498)
     at <anonymous> (https://scripts.clarity.ms/0.8.62/clarity.js:1:6603)
     at o (https://scripts.clarity.ms/0.8.62/clarity.js:1:5320)
+[ 1785330ms] [LOG] [vite] server connection lost. Polling for restart... @ https://app.base44.com/builder-bridge.js?t=1778340798:12740
+[ 1786546ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[ 1787077ms] [WARNING] Datadog Browser SDK: No storage available for session. We will not send any data. @ https://app.base44.com/builder-bridge.js?t=1778342144:12740
+[ 1788584ms] [WARNING] ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. @ https://app.base44.com/builder-bridge.js?t=1778342144:12740
+[ 1788585ms] [WARNING] ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. @ https://app.base44.com/builder-bridge.js?t=1778342144:12740

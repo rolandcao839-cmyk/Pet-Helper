@@ -5,6 +5,33 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lost Pets Board — Pet Helper</title>
   <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://rgfhpoimgizwqojbaduf.supabase.co" crossorigin>
+  <style>
+    .no-pets {
+      text-align: center;
+      padding: 80px 24px;
+      color: #999;
+    }
+    .no-pets .icon { font-size: 3rem; margin-bottom: 16px; }
+    .no-pets p { font-size: 1rem; margin-bottom: 24px; }
+    .loading {
+      text-align: center;
+      padding: 80px 24px;
+      color: #999;
+      font-size: 1rem;
+    }
+    .no-image {
+      width: 100%;
+      height: 180px;
+      background: #fff3e0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3rem;
+    }
+    .pet-date { color: #999; font-size: 0.82rem; margin-top: 4px; }
+  </style>
 </head>
 <body>
 
@@ -22,49 +49,66 @@
     <p>If you have spotted any of these animals, please contact the owner directly.</p>
   </div>
 
-  <div class="pet-grid">
-
-    <div class="pet-card">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Beautiful_GoldenRetriever.jpg/320px-Beautiful_GoldenRetriever.jpg" alt="Photo of Murphy" />
-      <div class="pet-card-body">
-        <span class="badge">Dog</span>
-        <h3>Murphy</h3>
-        <p>Golden Retriever &bull; Female</p>
-        <p>Last seen: Tahoe Forest Campsite, California</p>
-        <p>Date: October 15, 2024</p>
-        <p class="contact">Contact: (555) 012-3456</p>
-      </div>
-    </div>
-
-    <div class="pet-card">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Cat_November_2010-1a.jpg/320px-Cat_November_2010-1a.jpg" alt="Photo of Biscuit" />
-      <div class="pet-card-body">
-        <span class="badge">Cat</span>
-        <h3>Biscuit</h3>
-        <p>Orange tabby &bull; Male</p>
-        <p>Last seen: Elm Avenue, near the community garden</p>
-        <p>Date: April 28, 2026</p>
-        <p class="contact">Contact: (555) 098-7654</p>
-      </div>
-    </div>
-
-    <div class="pet-card">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Dog_Breeds.jpg/320px-Dog_Breeds.jpg" alt="Photo of Shadow" />
-      <div class="pet-card-body">
-        <span class="badge">Dog</span>
-        <h3>Shadow</h3>
-        <p>Black Labrador &bull; Male</p>
-        <p>Last seen: Riverside Trail, near the old bridge</p>
-        <p>Date: April 30, 2026</p>
-        <p class="contact">Contact: (555) 234-5678</p>
-      </div>
-    </div>
-
+  <div id="board-content">
+    <p class="loading">Loading reports...</p>
   </div>
 
   <footer>
     <p>Pet Helper — A Grade 6 Class Project &copy; 2026</p>
   </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase.js"></script>
+  <script>
+    async function loadReports() {
+      const { data: reports, error } = await db
+        .from('reports')
+        .select('*')
+        .order('created_at', { ascending: false })
+
+      const container = document.getElementById('board-content')
+
+      if (error || !reports || reports.length === 0) {
+        container.innerHTML = `
+          <div class="no-pets">
+            <div class="icon">🐾</div>
+            <p>No missing pets reported yet.</p>
+            <a href="report.html" class="btn">Report a Lost Pet</a>
+          </div>
+        `
+        return
+      }
+
+      const cards = reports.map(r => {
+        const imageSection = r.image_url
+          ? `<img src="${r.image_url}" alt="Photo of ${r.pet_name}" loading="lazy" style="width:100%;height:180px;object-fit:cover;" />`
+          : `<div class="no-image">🐾</div>`
+
+        const dateFormatted = r.date_last_seen
+          ? new Date(r.date_last_seen).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })
+          : 'Unknown date'
+
+        return `
+          <div class="pet-card">
+            ${imageSection}
+            <div class="pet-card-body">
+              <span class="badge">${r.pet_type || 'Pet'}</span>
+              <h3>${r.pet_name}</h3>
+              ${r.breed ? `<p>${r.breed}</p>` : ''}
+              <p>Last seen: ${r.location}</p>
+              <p class="pet-date">Date: ${dateFormatted}</p>
+              ${r.description ? `<p style="margin-top:8px;font-size:0.85rem;color:#777">${r.description}</p>` : ''}
+              <p class="contact" style="margin-top:10px">Contact: ${r.contact}</p>
+            </div>
+          </div>
+        `
+      }).join('')
+
+      container.innerHTML = `<div class="pet-grid">${cards}</div>`
+    }
+
+    loadReports()
+  </script>
 
 </body>
 </html>
